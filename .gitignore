@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/README.md
+!/invoice.py
+!/ocr.ps1
+!/启动发票报账.cmd
